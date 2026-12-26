@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arena Gaming - Puestos</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Arena Gaming</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link active" href="recursos.html">Puestos</a></li>
+          <li class="nav-item"><a class="nav-link" href="reserva.html">Reservar</a></li>
+          <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-4">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+        <li class="breadcrumb-item active text-light">Puestos</li>
+      </ol>
+    </nav>
+
+    <h1 class="h3 mb-3">Puestos disponibles</h1>
+
+    <form class="row g-2 mb-4">
+      <div class="col-md-5">
+        <select class="form-select">
+          <option>Todos los tipos</option>
+          <option>PC</option>
+          <option>Simulador</option>
+          <option>Sala VIP</option>
+        </select>
+      </div>
+      <div class="col-md-5">
+        <select class="form-select">
+          <option>Todos los estados</option>
+          <option>Libre</option>
+          <option>Ocupado</option>
+        </select>
+      </div>
+      <div class="col-md-2">
+        <button type="button" class="btn btn-app w-100">Buscar</button>
+      </div>
+    </form>
+
+    <div class="row g-3">
+      <div class="col-md-3">
+        <div class="card p-3">
+          <span class="badge libre mb-2">Libre</span>
+          <h5>PC-01</h5>
+          <p>5 €/h</p>
+          <a href="reserva.html" class="btn btn-app btn-sm">Reservar</a>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card p-3">
+          <span class="badge libre mb-2">Libre</span>
+          <h5>PC-02</h5>
+          <p>5 €/h</p>
+          <a href="reserva.html" class="btn btn-app btn-sm">Reservar</a>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card p-3">
+          <span class="badge ocupado mb-2">Ocupado</span>
+          <h5>Simulador F1</h5>
+          <p>8 €/h</p>
+          <button class="btn btn-app btn-sm" disabled>Ocupado</button>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card p-3">
+          <span class="badge bloqueado mb-2">Mantenimiento</span>
+          <h5>VR-01</h5>
+          <p>10 €/h</p>
+          <button class="btn btn-app btn-sm" disabled>Bloqueado</button>
+        </div>
+      </div>
+    </div>
+
+    <ul class="pagination justify-content-center mt-4">
+      <li class="page-item disabled"><a class="page-link" href="#">Anterior</a></li>
+      <li class="page-item active"><a class="page-link" href="#">1</a></li>
+      <li class="page-item"><a class="page-link" href="#">2</a></li>
+      <li class="page-item"><a class="page-link" href="#">Siguiente</a></li>
+    </ul>
+  </main>
+
+  <footer class="py-3 mt-5 text-center">
+    <div class="container">
+      <p class="mb-2">Arena Gaming · Proyecto DAW</p>
+      <a href="index.html" class="mx-2">Inicio</a>
+      <a href="recursos.html" class="mx-2">Puestos</a>
+      <a href="login.html" class="mx-2">Login</a>
+      <div class="mt-2">
+        <a href="#" class="btn btn-sm btn-outline-light">IG</a>
+        <a href="#" class="btn btn-sm btn-outline-light">YT</a>
+        <a href="#" class="btn btn-sm btn-outline-light">GH</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
